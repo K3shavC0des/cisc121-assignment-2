@@ -1,0 +1,1 @@
+Place your handwritten pseudocode photo or tablet screenshot in this folder.
